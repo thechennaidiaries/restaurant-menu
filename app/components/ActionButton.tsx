@@ -1,8 +1,16 @@
 "use client";
 
+import Link from "next/link";
+
 export default function ActionButton() {
   return (
-    <div className="flex justify-center w-full px-4">
+    <Link
+      href="https://swiy.co/restaurantmenu"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex justify-center w-full px-4"
+      style={{ display: "flex", width: "100%", textDecoration: "none" }}
+    >
       <div
         className="flex items-center justify-between cursor-pointer"
         style={{
@@ -68,6 +76,6 @@ export default function ActionButton() {
           </svg>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
