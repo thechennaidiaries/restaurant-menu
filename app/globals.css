@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: "Inter", sans-serif;
+  --color-bg: #000000;
+  --color-surface: #121212;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: rgba(255, 255, 255, 0.55);
+  --color-divider: rgba(255, 255, 255, 0.08);
+  --color-accent: #f5f5f7;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  background-color: var(--color-bg);
+  color-scheme: dark;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI",
+    system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  /* Prevent rubber-band scroll on iOS */
+  overscroll-behavior: none;
+  position: fixed;
+  width: 100%;
+}
+
+/* Remove all scrollbars globally */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+/* Prevent text selection on drag */
+.no-select {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* GPU-accelerated transforms */
+.gpu {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Hidden scrollbar for menu internal scroll */
+.menu-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+.menu-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hidden scrollbar for full menu horizontal deck */
+.full-menu-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+.full-menu-scroll::-webkit-scrollbar {
+  display: none;
+}
