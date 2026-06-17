@@ -21,11 +21,11 @@ export default function MenuCard({ category }: MenuCardProps) {
     >
       {/* Category Title */}
       <h2
-        className="text-white"
         style={{
-          fontSize: "28px",
+          color: "rgba(255, 255, 255, 0.9)",
+          fontSize: "20px",
           fontWeight: 700,
-          letterSpacing: "0.12em",
+          letterSpacing: "0.08em",
           flexShrink: 0,
         }}
       >
@@ -50,12 +50,12 @@ export default function MenuCard({ category }: MenuCardProps) {
             <div key={idx}>
               <div
                 className="flex items-center justify-between"
-                style={{ paddingTop: "12px", paddingBottom: "12px" }}
+                style={{ paddingTop: "10px", paddingBottom: "10px" }}
               >
                 <span
-                  className="text-white"
                   style={{
-                    fontSize: "17px",
+                    color: "rgba(255, 255, 255, 0.8)",
+                    fontSize: "14px",
                     fontWeight: 500,
                     lineHeight: 1.35,
                     flex: 1,
@@ -66,9 +66,9 @@ export default function MenuCard({ category }: MenuCardProps) {
                 </span>
                 <span
                   style={{
-                    fontSize: "17px",
+                    fontSize: "14px",
                     fontWeight: 600,
-                    color: "rgba(255,255,255,0.75)",
+                    color: "rgba(255, 255, 255, 0.55)",
                     flexShrink: 0,
                   }}
                 >
